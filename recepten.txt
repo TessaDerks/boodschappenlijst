@@ -130,7 +130,7 @@ vegaballetjes
 1 pak passata
 1 bol mozzarella
 
-# Hartige taart [Vlees]
+# Hartige taart [Hollands, Vlees]
 6 plakjes bladerdeeg
 1 broccoli
 150 g hamblokjes
@@ -156,13 +156,13 @@ Italiaanse kruiden
 1 bosje lente-ui
 2 el sojasaus
 
-# Shashuka (Oosters, Vega)
+# Shashuka [Oosters, Vega]
 2 paprika's
 1 blik tomatenblokjes
 4 eieren
 2 naanbroden
 
-# Pokebowl
+# Pokebowl [Oosters, Vega]
 120 gr rijst
 1 pak temphe
 1 blik mais
@@ -170,7 +170,7 @@ Italiaanse kruiden
 1 avocado
 1 zak wortel
 
-# Stampot (Avg, Vlees)
+# Stampot [Hollands, Vlees]
 1 pakje spekjes
 1 rookworst
 500 gr aardappelen
